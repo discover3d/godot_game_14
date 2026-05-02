@@ -1,0 +1,22 @@
+[gd_scene load_steps=6 format=3 uid="uid://db0ox6ucbachp"]
+
+[ext_resource type="Script" path="res://BeanMovement.gd" id="1_te4oe"]
+[ext_resource type="Texture2D" uid="uid://w2mowkdd3h5b" path="res://Smiley Face.png" id="2_aene5"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wf6e7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wj1jt"]
+albedo_texture = ExtResource("2_aene5")
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_syfy5"]
+material = SubResource("StandardMaterial3D_wj1jt")
+
+[node name="TestPlay" type="CharacterBody3D"]
+script = ExtResource("1_te4oe")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_wf6e7")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D"]
+transform = Transform3D(0.941653, 0, -0.336586, 0, 1, 0, 0.336586, 0, 0.941653, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_syfy5")

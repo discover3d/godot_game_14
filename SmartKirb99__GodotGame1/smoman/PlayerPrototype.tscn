@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://etqrila5xoti"]
+
+[ext_resource type="Script" path="res://BeanMovement.gd" id="1_d7b5m"]
+
+[node name="Player" type="Node3D"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="."]
+transform = Transform3D(0.397913, 0, 0, 0, 0.493577, 0, 0, 0, 0.411105, 0, 0, 0)
+script = ExtResource("1_d7b5m")

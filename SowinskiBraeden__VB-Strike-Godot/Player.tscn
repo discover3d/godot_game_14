@@ -1,0 +1,1037 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://sprites/layout.png" type="Texture" id=1]
+[ext_resource path="res://Scripts/Player.gd" type="Script" id=6]
+
+[sub_resource type="RectangleShape2D" id=9]
+extents = Vector2( 58.75, 57.75 )
+
+[sub_resource type="RectangleShape2D" id=10]
+extents = Vector2( 103.75, 49.75 )
+
+[sub_resource type="RectangleShape2D" id=8]
+extents = Vector2( 53, 155 )
+
+[sub_resource type="Animation" id=6]
+resource_name = "Jump"
+tracks/0/type = "value"
+tracks/0/path = NodePath("Skeleton2D/Hip/right_leg:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.920059, 13.006 ), Vector2( 0.920059, 13.006 ), Vector2( 0.920059, 13.006 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Skeleton2D/Hip/right_leg:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 159.075, 176.157, 176.9 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Skeleton2D/Hip/right_leg/right_calf:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 64.8821, 3.91501 ), Vector2( 64.8821, 3.91501 ), Vector2( 64.8821, 3.91501 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Skeleton2D/Hip/right_leg/right_calf:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 25.3116, 2.42692, -2.49932 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Skeleton2D/Hip/right_leg/right_calf/right_foot:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 94.0148, 2.5029 ), Vector2( 94.0148, 2.5029 ), Vector2( 94.0148, 2.5029 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Skeleton2D/Hip/right_leg/right_calf/right_foot:rotation_degrees")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -57.43, -25.41, -43.8 ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Skeleton2D/Hip/Left_leg:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1.09238, -14.9935 ), Vector2( 1.09238, -14.9935 ), Vector2( 1.09238, -14.9935 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Skeleton2D/Hip/Left_leg:rotation_degrees")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -191.282, -173.057, -173.7 ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Skeleton2D/Hip/Left_leg/left_calf:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 69.3539, -0.187073 ), Vector2( 69.3539, -0.187073 ), Vector2( 69.3539, -0.187073 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Skeleton2D/Hip/Left_leg/left_calf:rotation_degrees")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 30.2612, -1.29643, 3.07304 ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Skeleton2D/Hip:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 13, 134 ), Vector2( 20, 128 ), Vector2( 13, 127 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Skeleton2D/Hip:rotation_degrees")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -90.3526, -90.3526, -90.3526 ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Skeleton2D/Hip/Left_leg/left_calf/left_foot:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 93.7314, -2.73077 ), Vector2( 93.7314, -2.73077 ), Vector2( 93.7314, -2.73077 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Skeleton2D/Hip/Left_leg/left_calf/left_foot:rotation_degrees")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -71.8013, -34.8927, -63.0123 ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Skeleton2D/Hip/Chest:position")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 17.012, -1.89532 ), Vector2( 17.012, -1.89532 ), Vector2( 17.012, -1.89532 ) ]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Skeleton2D/Hip/Chest:rotation_degrees")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 26.5352, 5.75523, 0.0 ]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Skeleton2D/Hip/Chest/Head:position")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 70.9987, 0.436951 ), Vector2( 70.9987, 0.436951 ), Vector2( 70.9987, 0.436951 ) ]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Skeleton2D/Hip/Chest/Head:rotation_degrees")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -18.5947, -18.5947, 0.0 ]
+}
+tracks/18/type = "value"
+tracks/18/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left:position")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 58.1589, -25.6426 ), Vector2( 58.1589, -25.6426 ), Vector2( 58.1589, -25.6426 ) ]
+}
+tracks/19/type = "value"
+tracks/19/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left:rotation_degrees")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 183.482, 36.9961, -160.8 ]
+}
+tracks/20/type = "value"
+tracks/20/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left/Forearm_Left:position")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 51.2412, 1.52859 ), Vector2( 51.2412, 1.52859 ), Vector2( 51.2412, 1.52859 ) ]
+}
+tracks/21/type = "value"
+tracks/21/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left/Forearm_Left:rotation_degrees")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -42.5371, -42.5371, -42.5371 ]
+}
+tracks/22/type = "value"
+tracks/22/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left/Forearm_Left/Hand_Left:position")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 36.7599, 0.840359 ), Vector2( 36.7599, 0.840359 ), Vector2( 36.7599, 0.840359 ) ]
+}
+tracks/23/type = "value"
+tracks/23/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left/Forearm_Left/Hand_Left:rotation_degrees")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0 ]
+}
+tracks/24/type = "value"
+tracks/24/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right:position")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 57.8881, 18.3566 ), Vector2( 57.8881, 18.3566 ), Vector2( 57.8881, 18.3566 ) ]
+}
+tracks/25/type = "value"
+tracks/25/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right:rotation_degrees")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 170.172, 28.9884, 165.2 ]
+}
+tracks/26/type = "value"
+tracks/26/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right/forearm right:position")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 46.5721, 0.17984 ), Vector2( 46.5721, 0.17984 ), Vector2( 46.5721, 0.17984 ) ]
+}
+tracks/27/type = "value"
+tracks/27/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right/forearm right:rotation_degrees")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -6.30004, -28.1658, -6.30004 ]
+}
+tracks/28/type = "value"
+tracks/28/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right/forearm right/hand_right:position")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 38.2605, 1.06693 ), Vector2( 38.2605, 1.06693 ), Vector2( 38.2605, 1.06693 ) ]
+}
+tracks/29/type = "value"
+tracks/29/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right/forearm right/hand_right:rotation_degrees")
+tracks/29/interp = 1
+tracks/29/loop_wrap = true
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/keys = {
+"times": PoolRealArray( 0, 0.5, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0 ]
+}
+
+[sub_resource type="Animation" id=7]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("Skeleton2D/Hip/right_leg:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 0.920059, 13.006 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Skeleton2D/Hip/right_leg:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 159.075 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Skeleton2D/Hip/right_leg/right_calf:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 64.8821, 3.91501 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Skeleton2D/Hip/right_leg/right_calf:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 25.3116 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Skeleton2D/Hip/right_leg/right_calf/right_foot:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 94.0148, 2.5029 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Skeleton2D/Hip/right_leg/right_calf/right_foot:rotation_degrees")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -57.43 ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Skeleton2D/Hip/Left_leg:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 1.09238, -14.9935 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Skeleton2D/Hip/Left_leg:rotation_degrees")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -191.282 ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Skeleton2D/Hip/Left_leg/left_calf:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 69.3539, -0.187073 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Skeleton2D/Hip/Left_leg/left_calf:rotation_degrees")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 30.2612 ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Skeleton2D/Hip:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 13, 134 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Skeleton2D/Hip:rotation_degrees")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -90.3526 ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Skeleton2D/Hip/Left_leg/left_calf/left_foot:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 93.7314, -2.73077 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Skeleton2D/Hip/Left_leg/left_calf/left_foot:rotation_degrees")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -71.8013 ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Skeleton2D/Hip/Chest:position")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 17.012, -1.89532 ) ]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Skeleton2D/Hip/Chest:rotation_degrees")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 26.5352 ]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Skeleton2D/Hip/Chest/Head:position")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 70.9987, 0.436951 ) ]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Skeleton2D/Hip/Chest/Head:rotation_degrees")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -18.5947 ]
+}
+tracks/18/type = "value"
+tracks/18/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left:position")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 58.1589, -25.6426 ) ]
+}
+tracks/19/type = "value"
+tracks/19/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left:rotation_degrees")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -160.8 ]
+}
+tracks/20/type = "value"
+tracks/20/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left/Forearm_Left:position")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 51.2412, 1.52859 ) ]
+}
+tracks/21/type = "value"
+tracks/21/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left/Forearm_Left:rotation_degrees")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -42.5371 ]
+}
+tracks/22/type = "value"
+tracks/22/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left/Forearm_Left/Hand_Left:position")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 36.7599, 0.840359 ) ]
+}
+tracks/23/type = "value"
+tracks/23/path = NodePath("Skeleton2D/Hip/Chest/Arm_Left/Forearm_Left/Hand_Left:rotation_degrees")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0.0 ]
+}
+tracks/24/type = "value"
+tracks/24/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right:position")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 57.8881, 18.3566 ) ]
+}
+tracks/25/type = "value"
+tracks/25/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right:rotation_degrees")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 170.172 ]
+}
+tracks/26/type = "value"
+tracks/26/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right/forearm right:position")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 46.5721, 0.17984 ) ]
+}
+tracks/27/type = "value"
+tracks/27/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right/forearm right:rotation_degrees")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -6.30004 ]
+}
+tracks/28/type = "value"
+tracks/28/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right/forearm right/hand_right:position")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 38.2605, 1.06693 ) ]
+}
+tracks/29/type = "value"
+tracks/29/path = NodePath("Skeleton2D/Hip/Chest/Arm_Right/forearm right/hand_right:rotation_degrees")
+tracks/29/interp = 1
+tracks/29/loop_wrap = true
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0.0 ]
+}
+
+[sub_resource type="Animation" id=5]
+resource_name = "Test"
+tracks/0/type = "value"
+tracks/0/path = NodePath("Skeleton2D/Hip/Left_leg:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1.09238, -14.9935 ), Vector2( 1.09238, -14.9935 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Skeleton2D/Hip/Left_leg:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -256.614, -120.836 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Skeleton2D/Hip/Left_leg/left_calf:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 69.3539, -0.187073 ), Vector2( 69.3539, -0.187073 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Skeleton2D/Hip/Left_leg/left_calf:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 1.28324, 59.9317 ]
+}
+
+[node name="Player" type="KinematicBody2D"]
+position = Vector2( 496, 112 )
+script = ExtResource( 6 )
+
+[node name="BumpBox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BumpBox"]
+position = Vector2( 121, 96 )
+shape = SubResource( 9 )
+
+[node name="SetBox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="SetBox"]
+position = Vector2( 60.25, -56.25 )
+shape = SubResource( 10 )
+
+[node name="BodyCollision" type="CollisionShape2D" parent="."]
+position = Vector2( 10, 148 )
+shape = SubResource( 8 )
+
+[node name="Body" type="Polygon2D" parent="."]
+position = Vector2( -142, -36 )
+texture = ExtResource( 1 )
+skeleton = NodePath("../Skeleton2D")
+polygon = PoolVector2Array( 141.679, 60.7196, 162.219, 61.1694, 162.369, 73.4633, 176.612, 82.9085, 174.963, 155.622, 165.067, 163.718, 140.78, 163.868, 123.388, 156.372, 123.688, 81.5592, 140.63, 73.0135 )
+uv = PoolVector2Array( 141.679, 60.7196, 162.219, 61.1694, 162.369, 73.4633, 176.612, 82.9085, 174.963, 155.622, 165.067, 163.718, 140.78, 163.868, 123.388, 156.372, 123.688, 81.5592, 140.63, 73.0135 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="Head" type="Polygon2D" parent="Body"]
+position = Vector2( 1, 13 )
+z_index = 1
+color = Color( 0.964844, 0.840469, 0.840469, 1 )
+texture = ExtResource( 1 )
+skeleton = NodePath("../../Skeleton2D")
+polygon = PoolVector2Array( 146.37, 12.8148, 138.37, 19.8148, 137.37, 22.8148, 131.852, 28.3333, 132.407, 39.4444, 132.593, 42.037, 132.963, 46.2963, 135.37, 49.0741, 138.148, 50.3704, 140.37, 56.2963, 148.37, 59.8148, 159.37, 59.8148, 164.37, 56.8148, 166.37, 51.8148, 167.963, 36.8519, 171.37, 35.8148, 169.63, 28.5185, 172.963, 23.8889, 162.407, 17.7778, 162.963, 13.1481, 150.926, 13.7037, 148.37, 15.8148 )
+uv = PoolVector2Array( 146.37, 12.8148, 138.37, 19.8148, 137.37, 22.8148, 131.852, 28.3333, 132.407, 39.4444, 132.593, 42.037, 132.963, 46.2963, 135.37, 49.0741, 138.148, 50.3704, 140.37, 56.2963, 148.37, 59.8148, 159.37, 59.8148, 164.37, 56.8148, 166.37, 51.8148, 167.963, 36.8519, 171.37, 35.8148, 169.63, 28.5185, 172.963, 23.8889, 162.407, 17.7778, 162.963, 13.1481, 150.926, 13.7037, 148.37, 15.8148 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="Left_Arm" type="Polygon2D" parent="Body"]
+position = Vector2( 19, 1 )
+rotation = 0.00964569
+z_index = 1
+texture = ExtResource( 1 )
+skeleton = NodePath("../../Skeleton2D")
+polygon = PoolVector2Array( 101.852, 77.572, 112.963, 77.1605, 119.959, 84.9794, 111.111, 115.226, 100.412, 139.712, 92.7983, 144.65, 83.9506, 140.329, 81.07, 132.099 )
+uv = PoolVector2Array( 101.852, 77.572, 112.963, 77.1605, 119.959, 84.9794, 111.111, 115.226, 100.412, 139.712, 92.7983, 144.65, 83.9506, 140.329, 81.07, 132.099 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="Left_Forearm" type="Polygon2D" parent="Body/Left_Arm"]
+position = Vector2( 167.51, 259.396 )
+rotation = -3.23564
+texture = ExtResource( 1 )
+skeleton = NodePath("../../../Skeleton2D")
+polygon = PoolVector2Array( 48.5597, 91.7695, 46.0905, 97.3251, 53.2922, 133.333, 56.7901, 141.975, 63.9918, 144.444, 70.9876, 143.004, 75.5144, 135.597, 76.3374, 129.012, 63.5802, 97.3251, 58.642, 89.0946, 53.9095, 87.037 )
+uv = PoolVector2Array( 48.5597, 91.7695, 46.0905, 97.3251, 53.2922, 133.333, 56.7901, 141.975, 63.9918, 144.444, 70.9876, 143.004, 75.5144, 135.597, 76.3374, 129.012, 63.5802, 97.3251, 58.642, 89.0946, 53.9095, 87.037 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="left_hand" type="Polygon2D" parent="Body/Left_Arm/Left_Forearm"]
+position = Vector2( 120.641, 151.71 )
+rotation = -0.530344
+offset = Vector2( -278.741, -163.105 )
+texture = ExtResource( 1 )
+skeleton = NodePath("../../../../Skeleton2D")
+polygon = PoolVector2Array( 241.77, 81.07, 236.831, 59.6708, 237.86, 55.5555, 242.593, 56.7901, 243.827, 58.4362, 244.856, 50.2058, 249.588, 46.5021, 258.642, 48.5597, 264.403, 53.9095, 264.609, 60.6996, 255.144, 85.1852, 246.914, 85.5967 )
+uv = PoolVector2Array( 241.77, 81.07, 236.831, 59.6708, 237.86, 55.5555, 242.593, 56.7901, 243.827, 58.4362, 244.856, 50.2058, 249.588, 46.5021, 258.642, 48.5597, 264.403, 53.9095, 264.609, 60.6996, 255.144, 85.1852, 246.914, 85.5967 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="right_arm" type="Polygon2D" parent="Body"]
+position = Vector2( -21, 2 )
+z_index = -1
+texture = ExtResource( 1 )
+skeleton = NodePath("../../Skeleton2D")
+polygon = PoolVector2Array( 180.453, 86.4197, 184.156, 79.2181, 190.741, 77.3662, 197.737, 79.4239, 201.852, 87.2428, 217.49, 132.922, 214.403, 142.181, 207.819, 146.091, 199.177, 143.621, 186.214, 113.169, 178.395, 86.0082 )
+uv = PoolVector2Array( 180.453, 86.4197, 184.156, 79.2181, 190.741, 77.3662, 197.737, 79.4239, 201.852, 87.2428, 217.49, 132.922, 214.403, 142.181, 207.819, 146.091, 199.177, 143.621, 186.214, 113.169, 178.395, 86.0082 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="right_forearm" type="Polygon2D" parent="Body/right_arm"]
+position = Vector2( 210, 146 )
+rotation = -3.77166
+z_index = -4
+offset = Vector2( -243.328, -118.477 )
+texture = ExtResource( 1 )
+skeleton = NodePath("../../../Skeleton2D")
+polygon = PoolVector2Array( 241.77, 93.0041, 228.601, 130.247, 227.16, 139.712, 237.243, 144.856, 247.737, 140.946, 257.613, 99.3827, 256.379, 88.4774, 246.502, 86.8313 )
+uv = PoolVector2Array( 241.77, 93.0041, 228.601, 130.247, 227.16, 139.712, 237.243, 144.856, 247.737, 140.946, 257.613, 99.3827, 256.379, 88.4774, 246.502, 86.8313 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="right_hand" type="Polygon2D" parent="Body/right_arm/right_forearm"]
+position = Vector2( -241.608, -103.163 )
+texture = ExtResource( 1 )
+skeleton = NodePath("../../../../Skeleton2D")
+polygon = PoolVector2Array( 244.239, 83.5391, 249.383, 86.4197, 254.321, 84.1564, 266.049, 55.9671, 251.646, 44.0329, 245.679, 49.7942, 244.65, 58.4362, 239.095, 55.5555, 235.391, 59.465, 241.358, 83.5391 )
+uv = PoolVector2Array( 244.239, 83.5391, 249.383, 86.4197, 254.321, 84.1564, 266.049, 55.9671, 251.646, 44.0329, 245.679, 49.7942, 244.65, 58.4362, 239.095, 55.5555, 235.391, 59.465, 241.358, 83.5391 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ) ]
+
+[node name="left leg" type="Polygon2D" parent="Body"]
+position = Vector2( 19, -32 )
+z_index = -1
+texture = ExtResource( 1 )
+skeleton = NodePath("../../Skeleton2D")
+polygon = PoolVector2Array( 103.947, 181.579, 96.0526, 213.816, 95.3947, 259.868, 98.0263, 276.316, 123.684, 276.316, 136.184, 259.868, 142.105, 201.316, 140.789, 178.289, 125, 169.079 )
+uv = PoolVector2Array( 103.947, 181.579, 96.0526, 213.816, 95.3947, 259.868, 98.0263, 276.316, 123.684, 276.316, 136.184, 259.868, 142.105, 201.316, 140.789, 178.289, 125, 169.079 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="left calf" type="Polygon2D" parent="Body/left leg"]
+position = Vector2( 51, 54 )
+texture = ExtResource( 1 )
+skeleton = NodePath("../../../Skeleton2D")
+polygon = PoolVector2Array( 45.3947, 198.026, 36.1842, 282.895, 41.4474, 306.579, 55.9211, 309.211, 67.7632, 298.684, 71, 282, 86.8421, 205.263, 66.4474, 178.947 )
+uv = PoolVector2Array( 45.3947, 198.026, 36.1842, 282.895, 41.4474, 306.579, 55.9211, 309.211, 67.7632, 298.684, 71, 282, 86.8421, 205.263, 66.4474, 178.947 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="left foot" type="Polygon2D" parent="Body/left leg/left calf"]
+position = Vector2( -77, 5 )
+texture = ExtResource( 1 )
+skeleton = NodePath("../../../../Skeleton2D")
+polygon = PoolVector2Array( 115.311, 301.435, 120.096, 285.167, 135.407, 285.646, 150.239, 298.086, 151.675, 311.483, 149.282, 317.225, 109.569, 317.225 )
+uv = PoolVector2Array( 115.311, 301.435, 120.096, 285.167, 135.407, 285.646, 150.239, 298.086, 151.675, 311.483, 149.282, 317.225, 109.569, 317.225 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 1, 1, 1, 1, 1, 1, 1 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="right leg" type="Polygon2D" parent="Body"]
+position = Vector2( 164, 194 )
+rotation = 0.115192
+scale = Vector2( 0.999083, 1.00413 )
+z_index = -2
+offset = Vector2( -185.17, -225.07 )
+texture = ExtResource( 1 )
+skeleton = NodePath("../../Skeleton2D")
+polygon = PoolVector2Array( 160.766, 187.081, 157.895, 209.091, 171.77, 266.507, 187.56, 276.555, 202.871, 272.249, 210.048, 261.722, 197.608, 183.732, 177.512, 168.9 )
+uv = PoolVector2Array( 160.766, 187.081, 157.895, 209.091, 171.77, 266.507, 187.56, 276.555, 202.871, 272.249, 210.048, 261.722, 197.608, 183.732, 177.512, 168.9 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="right calf" type="Polygon2D" parent="Body/right leg"]
+position = Vector2( -234.791, -173.476 )
+texture = ExtResource( 1 )
+skeleton = NodePath("../../../Skeleton2D")
+polygon = PoolVector2Array( 224.88, 203.828, 232.536, 265.072, 246.89, 300.957, 255.502, 310.048, 272.727, 303.828, 275.598, 289.952, 263.158, 203.349, 243.062, 182.775, 229.187, 188.995 )
+uv = PoolVector2Array( 224.88, 203.828, 232.536, 265.072, 246.89, 300.957, 255.502, 310.048, 272.727, 303.828, 275.598, 289.952, 263.158, 203.349, 243.062, 182.775, 229.187, 188.995 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="right foot" type="Polygon2D" parent="Body/right leg/right calf"]
+position = Vector2( 264.242, 305.428 )
+rotation = -0.115192
+offset = Vector2( -181.824, -302.894 )
+texture = ExtResource( 1 )
+skeleton = NodePath("../../../../Skeleton2D")
+polygon = PoolVector2Array( 169.856, 292.823, 164.593, 307.655, 166.986, 316.268, 177.99, 315.789, 201.435, 315.311, 203.349, 304.306, 194.737, 295.694, 185.167, 287.56, 169.378, 283.254 )
+uv = PoolVector2Array( 169.856, 292.823, 164.593, 307.655, 166.986, 316.268, 177.99, 315.789, 201.435, 315.311, 203.349, 304.306, 194.737, 295.694, 185.167, 287.56, 169.378, 283.254 )
+bones = [ "Hip", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/right_leg/right_calf/right_foot", PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1 ), "Hip/Left_leg", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Left_leg/left_calf/left_foot", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Head", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Left/Forearm_Left/Hand_Left", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ), "Hip/Chest/Arm_Right/forearm right/hand_right", PoolRealArray( 0, 0, 0, 0, 0, 0, 0, 0, 0 ) ]
+
+[node name="Skeleton2D" type="Skeleton2D" parent="."]
+
+[node name="Hip" type="Bone2D" parent="Skeleton2D"]
+position = Vector2( 13, 134 )
+rotation = -1.57695
+rest = Transform2D( -0.00615359, -0.999981, 0.999981, -0.00615359, 13, 127 )
+
+[node name="right_leg" type="Bone2D" parent="Skeleton2D/Hip"]
+position = Vector2( 0.920059, 13.006 )
+rotation = 2.77638
+rest = Transform2D( -0.998536, 0.0540863, -0.0540863, -0.998536, 0.920059, 13.006 )
+default_length = 70.0
+
+[node name="right_calf" type="Bone2D" parent="Skeleton2D/Hip/right_leg"]
+position = Vector2( 64.8821, 3.91501 )
+rotation = 0.441771
+scale = Vector2( 0.999999, 0.999999 )
+rest = Transform2D( 0.999048, -0.0436075, 0.0436075, 0.999048, 64.8821, 3.91501 )
+default_length = 80.0
+
+[node name="right_foot" type="Bone2D" parent="Skeleton2D/Hip/right_leg/right_calf"]
+position = Vector2( 94.0148, 2.5029 )
+rotation = -1.00234
+rest = Transform2D( 0.72176, -0.692143, 0.692143, 0.72176, 94.0148, 2.5029 )
+
+[node name="Left_leg" type="Bone2D" parent="Skeleton2D/Hip"]
+position = Vector2( 1.09238, -14.9935 )
+rotation = -3.3385
+rest = Transform2D( -0.99396, -0.109741, 0.109741, -0.99396, 1.09238, -14.9935 )
+default_length = 70.0
+__meta__ = {
+"_edit_ik_": true
+}
+
+[node name="left_calf" type="Bone2D" parent="Skeleton2D/Hip/Left_leg"]
+position = Vector2( 69.3539, -0.187073 )
+rotation = 0.528158
+rest = Transform2D( 0.998562, 0.053609, -0.053609, 0.998562, 69.3539, -0.187073 )
+default_length = 80.0
+
+[node name="left_foot" type="Bone2D" parent="Skeleton2D/Hip/Left_leg/left_calf"]
+position = Vector2( 93.7314, -2.73077 )
+rotation = -1.25317
+rest = Transform2D( 0.4538, -0.891104, 0.891104, 0.4538, 93.7314, -2.73077 )
+
+[node name="Chest" type="Bone2D" parent="Skeleton2D/Hip"]
+position = Vector2( 17.012, -1.89532 )
+rotation = 0.463127
+rest = Transform2D( 1, 0, 0, 1, 17.012, -1.89532 )
+default_length = 70.0
+
+[node name="Head" type="Bone2D" parent="Skeleton2D/Hip/Chest"]
+position = Vector2( 70.9987, 0.436951 )
+rotation = -0.324539
+rest = Transform2D( 1, 0, 0, 1, 70.9987, 0.436951 )
+
+[node name="Arm_Left" type="Bone2D" parent="Skeleton2D/Hip/Chest"]
+position = Vector2( 58.1589, -25.6426 )
+rotation = -2.80649
+rest = Transform2D( -0.944377, -0.328866, 0.328866, -0.944377, 58.1589, -25.6426 )
+default_length = 50.0
+
+[node name="Forearm_Left" type="Bone2D" parent="Skeleton2D/Hip/Chest/Arm_Left"]
+position = Vector2( 51.2412, 1.52859 )
+rotation = -0.742412
+rest = Transform2D( 0.73684, -0.676067, 0.676067, 0.73684, 51.2412, 1.52859 )
+
+[node name="Hand_Left" type="Bone2D" parent="Skeleton2D/Hip/Chest/Arm_Left/Forearm_Left"]
+position = Vector2( 36.7599, 0.840359 )
+rest = Transform2D( 1, 0, 0, 1, 36.7599, 0.840359 )
+
+[node name="Arm_Right" type="Bone2D" parent="Skeleton2D/Hip/Chest"]
+position = Vector2( 57.8881, 18.3566 )
+rotation = 2.97006
+rest = Transform2D( -0.966822, 0.25545, -0.25545, -0.966822, 57.8881, 18.3566 )
+default_length = 50.0
+
+[node name="forearm right" type="Bone2D" parent="Skeleton2D/Hip/Chest/Arm_Right"]
+position = Vector2( 46.5721, 0.17984 )
+rotation = -0.109956
+rest = Transform2D( 0.993961, -0.109735, 0.109735, 0.993961, 46.5721, 0.17984 )
+default_length = 35.0
+
+[node name="hand_right" type="Bone2D" parent="Skeleton2D/Hip/Chest/Arm_Right/forearm right"]
+position = Vector2( 38.2605, 1.06693 )
+rest = Transform2D( 1, 0, 0, 1, 38.2605, 1.06693 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+anims/Jump = SubResource( 6 )
+anims/RESET = SubResource( 7 )
+anims/Test = SubResource( 5 )
+
+[connection signal="body_entered" from="BumpBox" to="." method="_on_BumpBox_body_entered"]
+[connection signal="body_exited" from="BumpBox" to="." method="_on_BumpBox_body_exited"]
+[connection signal="body_entered" from="SetBox" to="." method="_on_SetBox_body_entered"]
+[connection signal="body_exited" from="SetBox" to="." method="_on_SetBox_body_exited"]

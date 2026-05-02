@@ -1,0 +1,6 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://rm8p81ydn8ae"]
+
+[ext_resource type="Shader" path="res://resources/Echo.gdshader" id="1_j2uok"]
+
+[resource]
+shader = ExtResource("1_j2uok")

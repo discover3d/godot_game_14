@@ -1,0 +1,79 @@
+[gd_scene load_steps=6 format=3 uid="uid://5ftrscmcfhkg"]
+
+[ext_resource type="PackedScene" uid="uid://cprflfxjes833" path="res://floor.tscn" id="1_dalnv"]
+[ext_resource type="PackedScene" uid="uid://db0ox6ucbachp" path="res://The Testing Player.tscn" id="2_e70do"]
+[ext_resource type="Script" path="res://CameraControl.gd" id="3_mavub"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_84mtd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nni77"]
+albedo_color = Color(0.838367, 3.82639e-06, 7.70092e-07, 1)
+
+[node name="Node" type="Node"]
+
+[node name="Floor" parent="." instance=ExtResource("1_dalnv")]
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Floor"]
+transform = Transform3D(1, -1.86265e-09, -1.16415e-10, 0, -0.0632434, 0.997998, -1.86265e-09, -0.997999, -0.0632435, 0, 258.957, -0.0299664)
+light_energy = 16.0
+light_indirect_energy = 16.0
+light_volumetric_fog_energy = 16.0
+spot_range = 1538.49
+spot_angle = 60.5516
+
+[node name="TestPlay" parent="." instance=ExtResource("2_e70do")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 487.156, 0)
+
+[node name="Marker3D" type="Marker3D" parent="TestPlay"]
+transform = Transform3D(-0.986109, 0, 0.166098, 0, 1, 0, -0.166098, 0, -0.986109, 0, 0, 0)
+
+[node name="Lights" type="SpotLight3D" parent="TestPlay/Marker3D"]
+transform = Transform3D(0.999662, 0.025933, 0.00164338, -0.025985, 0.997661, 0.0632221, 9.31323e-10, -0.0632435, 0.997998, 0.000778677, 4.5035, 14.8073)
+light_energy = 16.0
+light_indirect_energy = 16.0
+light_volumetric_fog_energy = 16.0
+spot_range = 133.176
+spot_angle = 60.5516
+
+[node name="Camera" type="SpotLight3D" parent="TestPlay/Marker3D"]
+transform = Transform3D(-0.999662, -0.025933, -0.00164329, -0.025985, 0.997661, 0.0632221, -8.79374e-08, 0.0632435, -0.997998, 0.001, 4.504, -14.807)
+light_energy = 16.0
+light_indirect_energy = 16.0
+light_volumetric_fog_energy = 16.0
+spot_range = 133.176
+spot_angle = 60.5516
+
+[node name="Test The" type="SpotLight3D" parent="TestPlay/Marker3D"]
+transform = Transform3D(1.19209e-07, -0.0632435, 0.997998, -0.025985, 0.997661, 0.0632221, -0.999662, -0.025933, -0.00164326, 14.807, 4.504, 0)
+light_energy = 16.0
+light_indirect_energy = 16.0
+light_volumetric_fog_energy = 16.0
+spot_range = 133.176
+spot_angle = 60.5516
+
+[node name="Player Character" type="SpotLight3D" parent="TestPlay/Marker3D"]
+transform = Transform3D(-2.98023e-08, 0.0632435, -0.997998, -0.025985, 0.997661, 0.0632221, 0.999662, 0.025933, 0.00164336, -14.807, 4.504, 0)
+light_energy = 16.0
+light_indirect_energy = 16.0
+light_volumetric_fog_energy = 16.0
+spot_range = 133.176
+spot_angle = 60.5516
+
+[node name="CameraPivot" type="Marker3D" parent="TestPlay"]
+transform = Transform3D(-0.958477, 0.0397473, -0.282386, 2.81567e-09, 0.990239, 0.139381, 0.28517, 0.133594, -0.949122, 0, 0, 0)
+script = ExtResource("3_mavub")
+
+[node name="Camera3D" type="Camera3D" parent="TestPlay/CameraPivot"]
+transform = Transform3D(1, 1.49012e-08, -2.98023e-08, 0, 0.998863, 0.0476646, 0, -0.0476646, 0.998863, 0.0465547, -0.631107, 6.59629)
+fov = 60.0
+size = 6.559
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+transform = Transform3D(0.99105, -0.07273, 0.111944, -0.11198, 0.00360511, 0.993703, -0.0726757, -0.997345, -0.00457171, 2.50473, 1.40995, 6.1279)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(0.996088, 0.0164746, -0.0868235, -0.0164746, 0.999864, 0.000716493, 0.0868236, 0.000716612, 0.996224, -0.495872, 0.0370282, -0.195144)
+shape = SubResource("BoxShape3D_84mtd")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="StaticBody3D/CollisionShape3D"]
+material = SubResource("StandardMaterial3D_nni77")

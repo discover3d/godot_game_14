@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://dgixp8sc7f7bd"]
+
+[ext_resource type="PackedScene" uid="uid://cf82dabu513fb" path="res://scenes/Enemies/AbstractEnemy.tscn" id="1_tww7u"]
+
+[node name="Gnat" instance=ExtResource("1_tww7u")]

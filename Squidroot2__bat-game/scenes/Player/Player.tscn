@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3 uid="uid://k0i8csqioum5"]
+
+[ext_resource type="Script" path="res://scenes/Player/Player.cs" id="1_m3qb3"]
+[ext_resource type="SpriteFrames" uid="uid://bmt7ybhroh5mf" path="res://scenes/Player/flight_animation.tres" id="2_jxot2"]
+[ext_resource type="PackedScene" uid="uid://b6ipkj5mr4fl8" path="res://scenes/BoundaryDetector/BoundaryDetector.tscn" id="3_gro1a"]
+[ext_resource type="AudioStream" uid="uid://d0ytcskhf3bt5" path="res://assets/sounds/wing-flap-1-6434-clipped.ogg" id="4_dxej5"]
+[ext_resource type="AudioStream" uid="uid://dke4n5hvdr0fx" path="res://assets/sounds/double-squeak-2-103875-clipped.ogg" id="5_22284"]
+
+[node name="Player" type="CharacterBody2D"]
+motion_mode = 1
+slide_on_ceiling = false
+script = ExtResource("1_m3qb3")
+
+[node name="BatSprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("2_jxot2")
+animation = &"flap"
+
+[node name="BoundaryDetector" parent="." instance=ExtResource("3_gro1a")]
+
+[node name="FlapSoundPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_dxej5")
+
+[node name="ScreetchSoundPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_22284")
+
+[node name="ScreetchTimer" type="Timer" parent="."]
+wait_time = 0.5
+one_shot = true
+
+[connection signal="BoundaryEntered" from="BoundaryDetector" to="." method="onBoundaryDetector_BoundaryEntered"]

@@ -1,0 +1,13 @@
+[*.cs]
+
+# Define camel case style
+dotnet_naming_style.camel_case.capitalization = camel_case
+
+# Define private method symbol
+dotnet_naming_symbols.private_methods.applicable_kinds = method
+dotnet_naming_symbols.private_methods.applicable_accessibilities = private
+
+# private methods use camel case
+dotnet_naming_rule.private_methods_camel_case.symbols = private_methods
+dotnet_naming_rule.private_methods_camel_case.style = camel_case
+dotnet_naming_rule.private_methods_camel_case.severity = warning

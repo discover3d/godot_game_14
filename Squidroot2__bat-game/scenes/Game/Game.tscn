@@ -1,0 +1,253 @@
+[gd_scene load_steps=18 format=3 uid="uid://fccb1pc3dbog"]
+
+[ext_resource type="PackedScene" uid="uid://k0i8csqioum5" path="res://scenes/Player/Player.tscn" id="1_cx82q"]
+[ext_resource type="Script" path="res://scenes/Game/Game.cs" id="1_mukb5"]
+[ext_resource type="Script" path="res://scenes/Game/DayNightManager.cs" id="2_fu2ef"]
+[ext_resource type="Texture2D" uid="uid://cthkdjdoajxch" path="res://assets/background2.png" id="3_qmjgo"]
+[ext_resource type="Script" path="res://scenes/Game/Boundary.cs" id="3_st8uy"]
+[ext_resource type="Script" path="res://ui/GuiContainer.cs" id="5_wppuk"]
+[ext_resource type="PackedScene" uid="uid://cf82dabu513fb" path="res://scenes/Enemies/AbstractEnemy.tscn" id="6_lilbd"]
+[ext_resource type="Script" path="res://scenes/Game/EchoManager.cs" id="7_yqfrt"]
+[ext_resource type="Script" path="res://ui/FpsCounter.cs" id="9_2w5hm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8fsmd"]
+size = Vector2(1920, 1080)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_t3psv"]
+normal = Vector2(0, 1)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_rbxl6"]
+
+[sub_resource type="Animation" id="Animation_cbb3p"]
+resource_name = "RevealGameOver"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("..:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_y0vps"]
+_data = {
+"RevealGameOver": SubResource("Animation_cbb3p")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_88lsw"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_gmy0p"]
+font_size = 36
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8v8h6"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 0, 0.207843)
+border_blend = true
+
+[node name="Game" type="Node"]
+script = ExtResource("1_mukb5")
+
+[node name="DayNightManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("2_fu2ef")
+
+[node name="BackgroundLayer" type="CanvasLayer" parent="."]
+layer = -10
+
+[node name="BackgroundCanvasModulate" type="CanvasModulate" parent="BackgroundLayer"]
+unique_name_in_owner = true
+position = Vector2(960, 540)
+scale = Vector2(0.5, 0.5)
+
+[node name="Background" type="Sprite2D" parent="BackgroundLayer"]
+position = Vector2(960, 540)
+scale = Vector2(0.52, 0.52)
+texture = ExtResource("3_qmjgo")
+
+[node name="BoundaryContainer" type="Node" parent="."]
+
+[node name="LeftBoundary" type="Area2D" parent="BoundaryContainer"]
+position = Vector2(-960, 540)
+monitoring = false
+script = ExtResource("3_st8uy")
+BoundaryType = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BoundaryContainer/LeftBoundary"]
+shape = SubResource("RectangleShape2D_8fsmd")
+
+[node name="RightBoundary" type="Area2D" parent="BoundaryContainer"]
+position = Vector2(2880, 540)
+monitoring = false
+script = ExtResource("3_st8uy")
+BoundaryType = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BoundaryContainer/RightBoundary"]
+shape = SubResource("RectangleShape2D_8fsmd")
+
+[node name="TopBoundary" type="Area2D" parent="BoundaryContainer"]
+position = Vector2(960, 0)
+monitoring = false
+script = ExtResource("3_st8uy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BoundaryContainer/TopBoundary"]
+shape = SubResource("WorldBoundaryShape2D_t3psv")
+
+[node name="BottomBoundary" type="Area2D" parent="BoundaryContainer"]
+position = Vector2(960, 1040)
+monitoring = false
+script = ExtResource("3_st8uy")
+BoundaryType = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BoundaryContainer/BottomBoundary"]
+shape = SubResource("WorldBoundaryShape2D_rbxl6")
+
+[node name="StartPosition" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(960, 360)
+
+[node name="EnemyLayer" type="CanvasLayer" parent="."]
+layer = -5
+
+[node name="EnemyCanvasModulate" type="CanvasModulate" parent="EnemyLayer"]
+unique_name_in_owner = true
+
+[node name="EnemyContainer" type="Node" parent="EnemyLayer"]
+unique_name_in_owner = true
+
+[node name="Enemy" parent="EnemyLayer/EnemyContainer" instance=ExtResource("6_lilbd")]
+position = Vector2(-200, 400)
+
+[node name="EchoLayer" type="CanvasLayer" parent="."]
+unique_name_in_owner = true
+layer = -4
+
+[node name="PlayerLayer" type="CanvasLayer" parent="."]
+
+[node name="Player" parent="PlayerLayer" instance=ExtResource("1_cx82q")]
+unique_name_in_owner = true
+position = Vector2(960, 360)
+
+[node name="EchoManager" type="Node" parent="."]
+script = ExtResource("7_yqfrt")
+
+[node name="GuiLayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="GuiContainer" type="MarginContainer" parent="GuiLayer"]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 50
+script = ExtResource("5_wppuk")
+
+[node name="GuiAnimationPlayer" type="AnimationPlayer" parent="GuiLayer/GuiContainer"]
+root_node = NodePath("../MarginContainer/GameOverContainer/GameOverLabel")
+libraries = {
+"": SubResource("AnimationLibrary_y0vps")
+}
+
+[node name="HudBar" type="HBoxContainer" parent="GuiLayer/GuiContainer"]
+modulate = Color(1, 1, 1, 0.411765)
+layout_mode = 2
+size_flags_vertical = 0
+alignment = 1
+
+[node name="ScoreContainer" type="PanelContainer" parent="GuiLayer/GuiContainer/HudBar"]
+layout_mode = 2
+size_flags_horizontal = 2
+
+[node name="Label" type="Label" parent="GuiLayer/GuiContainer/HudBar/ScoreContainer"]
+layout_mode = 2
+text = "10000"
+label_settings = SubResource("LabelSettings_88lsw")
+
+[node name="NightContainer" type="PanelContainer" parent="GuiLayer/GuiContainer/HudBar"]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="Label" type="Label" parent="GuiLayer/GuiContainer/HudBar/NightContainer"]
+layout_mode = 2
+text = "Night: 0"
+
+[node name="TimerContainer" type="PanelContainer" parent="GuiLayer/GuiContainer/HudBar"]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="ProgressBar" type="ProgressBar" parent="GuiLayer/GuiContainer/HudBar/TimerContainer"]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="GuiLayer/GuiContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="GameOverContainer" type="VBoxContainer" parent="GuiLayer/GuiContainer/MarginContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="GameOverLabel" type="Label" parent="GuiLayer/GuiContainer/MarginContainer/GameOverContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Game Over"
+label_settings = SubResource("LabelSettings_gmy0p")
+horizontal_alignment = 1
+
+[node name="GameOverReasonLabel" type="Label" parent="GuiLayer/GuiContainer/MarginContainer/GameOverContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "You Crashed!"
+
+[node name="RestartButton" type="Button" parent="GuiLayer/GuiContainer/MarginContainer/GameOverContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_8v8h6")
+disabled = true
+text = "Restart"
+
+[node name="StartContainer" type="VBoxContainer" parent="GuiLayer/GuiContainer/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Instructions" type="Label" parent="GuiLayer/GuiContainer/MarginContainer/StartContainer"]
+layout_mode = 2
+text = "Left-Click to Flap
+Right-Click to Screetch
+A/D for Left/Right"
+horizontal_alignment = 1
+
+[node name="Prompt" type="Label" parent="GuiLayer/GuiContainer/MarginContainer/StartContainer"]
+layout_mode = 2
+text = "Flap to Start"
+horizontal_alignment = 1
+
+[node name="MarginContainer2" type="MarginContainer" parent="GuiLayer/GuiContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="FpsCounter" type="Label" parent="GuiLayer/GuiContainer/MarginContainer2"]
+layout_mode = 2
+text = "100"
+script = ExtResource("9_2w5hm")
+
+[connection signal="Crashed" from="PlayerLayer/Player" to="." method="onPlayer_Crashed"]
+[connection signal="Screetch" from="PlayerLayer/Player" to="." method="onPlayer_Screetched"]
+[connection signal="Screetch" from="PlayerLayer/Player" to="EchoManager" method="onPlayer_Screetched"]
+[connection signal="RestartButtonPressed" from="GuiLayer/GuiContainer" to="." method="onGuiContainer_RestartButtonPressed"]
+[connection signal="pressed" from="GuiLayer/GuiContainer/MarginContainer/GameOverContainer/RestartButton" to="GuiLayer/GuiContainer" method="onRestartButton_Pressed"]

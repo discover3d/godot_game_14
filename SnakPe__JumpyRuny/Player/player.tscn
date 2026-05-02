@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://bhs7uycojtxnt"]
+
+[ext_resource type="Script" path="res://Player/player.gd" id="1_ta52s"]
+[ext_resource type="Texture2D" uid="uid://c2ro5ixuo6cxq" path="res://Player/aporedjpg_id_948091a8_b_bravo_w_1100_rm_sk-removebg-preview.png" id="2_du57f"]
+
+[node name="Player" type="CharacterBody2D"]
+position = Vector2(278, 191)
+script = ExtResource("1_ta52s")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(34, 3)
+texture = ExtResource("2_du57f")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+visible = false
+position = Vector2(37, 2)
+polygon = PackedVector2Array(32, 29, 42, 55, 63, 80, 93, 96, 114, 103, 136, 114, 151, 127, 174, 139, 208, 150, 232, 155, 247, 165, 251, 179, 251, 252, -217, 251, -225, 212, -220, 171, -205, 136, -182, 119, -148, 109, -128, 101, -107, 92, -102, 89, -129, 55, -140, 40, -144, 23, -153, 6, -156, -10, -163, -29, -167, -42, -169, -53, -180, -72, -183, -85, -186, -94, -190, -102, -204, -110, -215, -118, -222, -129, -225, -145, -224, -158, -219, -173, -217, -188, -209, -192, -196, -200, -178, -212, -163, -218, -132, -224, -91, -226, -57, -218, -20, -206, -3, -188, 11, -171, 12, -143, 11, -112, 11, -87, 21, -89, 31, -82, 35, -69, 36, -55, 35, -42, 32, -26, 25, -20, 24, -4, 26, 11)
+
+[node name="Camera2D" type="Camera2D" parent="."]

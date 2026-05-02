@@ -1,0 +1,39 @@
+[gd_scene load_steps=5 format=3 uid="uid://by0imrhj0bnco"]
+
+[ext_resource type="Script" path="res://Scenes/PlayerController.gd" id="1_bxh8f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ian0a"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ccd1i"]
+size = Vector3(6.81775, 0.173828, 6.47717)
+
+[sub_resource type="BoxMesh" id="BoxMesh_h3k0x"]
+
+[node name="DevScene002" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.478406, -0.707107, 0.5207, 0.478406, 0.707107, 0.5207, -0.736381, 0, 0.676568, -3.46719, 7.84022, 4.00989)
+
+[node name="RigidBody3D" type="RigidBody3D" parent="."]
+axis_lock_angular_x = true
+axis_lock_angular_z = true
+mass = 70.0
+gravity_scale = 0.0
+linear_damp = 5.0
+angular_damp = 5.0
+script = ExtResource("1_bxh8f")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D"]
+shape = SubResource("BoxShape3D_ian0a")
+
+[node name="Camera3D" type="Camera3D" parent="RigidBody3D"]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0719607, -1.66119, 0.0756731)
+shape = SubResource("BoxShape3D_ccd1i")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D"]
+transform = Transform3D(6.6, 0, 0, 0, 0.12732, 0, 0, 0, 6.30971, 0.0685997, -1.66571, 0.0686008)
+mesh = SubResource("BoxMesh_h3k0x")

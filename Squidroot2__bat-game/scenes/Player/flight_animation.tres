@@ -1,0 +1,75 @@
+[gd_resource type="SpriteFrames" load_steps=10 format=3 uid="uid://bmt7ybhroh5mf"]
+
+[ext_resource type="Texture2D" uid="uid://br4668h07hirh" path="res://assets/noBKG_BatFlight_strip_greenEyes.png" id="1_8d1db"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h8mal"]
+atlas = ExtResource("1_8d1db")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xq8du"]
+atlas = ExtResource("1_8d1db")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5x57t"]
+atlas = ExtResource("1_8d1db")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nebgs"]
+atlas = ExtResource("1_8d1db")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6y4mh"]
+atlas = ExtResource("1_8d1db")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ki0nq"]
+atlas = ExtResource("1_8d1db")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vd01n"]
+atlas = ExtResource("1_8d1db")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shqgw"]
+atlas = ExtResource("1_8d1db")
+region = Rect2(384, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h8mal")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xq8du")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5x57t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nebgs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6y4mh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ki0nq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vd01n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_shqgw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h8mal")
+}],
+"loop": false,
+"name": &"flap",
+"speed": 60.0
+}]

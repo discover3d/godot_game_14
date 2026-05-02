@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://b6ipkj5mr4fl8"]
+
+[ext_resource type="Script" path="res://scenes/BoundaryDetector/BoundaryDetector.cs" id="1_tiooa"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qg2ou"]
+radius = 1.0
+
+[node name="BoundaryDetector" type="Area2D"]
+collision_layer = 0
+monitorable = false
+script = ExtResource("1_tiooa")
+
+[node name="BoundaryCollisionShape" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_qg2ou")
+
+[connection signal="area_entered" from="." to="." method="onBoundaryEntered"]
+[connection signal="area_exited" from="." to="." method="onBoundaryExited"]
